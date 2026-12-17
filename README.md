@@ -25,7 +25,7 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 Open the folder in VS Code, then open `index.html` with Live Preview.
 
 ## Live site : 
-[https://maximharris-png.github.io/explorateur-musees_complete/]
+[https://maximharris-png.github.io/explorateur-musees/]
 
 ## Tests
 
