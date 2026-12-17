@@ -1,10 +1,18 @@
 # Brittany museums explorer
 
-<!-- Write this README in English. Keep it short and up to date. -->
-
 ## What it does
 
-<!-- One or two sentences: what a visitor can do with this page. -->
+This page displays a list of museums in Brittany loaded from an API whith a search bar and filtering options to explore it. Each museum has basic information displayed such as their name, location and the URL to their website.
+
+## Features
+- US-1: list of museums (name and city), with a summary
+- US-2: search by name or city
+- US-3: details of a museum, usable with the keyboard
+- US-4: live data from the API, with a clear message if it fails
+
+## Screenshots
+![Desktop view, 1280 px](captures/web.png)
+![Mobile view, 375 px](captures/mobile.png)
 
 ## Data source and licence
 
@@ -16,10 +24,14 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 
 Open the folder in VS Code, then open `index.html` with Live Preview.
 
+## Live site : 
+[https://maximharris-png.github.io/explorateur-musees_complete/]
+
 ## Tests
 
 `node --test projet-1.test.js`
+`node --test projet-1-t1.test.js`
+`node --test projet-1-t3.test.js`
 
 ## AI usage
-
-<!-- Tools used and what for, or "none". -->
+Only the CS50.ai chatbot was used to figure out concepts we were still struggling with.
